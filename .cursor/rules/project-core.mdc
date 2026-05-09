@@ -1,0 +1,21 @@
+---
+description: Project core rules and context loading entry
+globs: **/*
+---
+
+# Project Core Rules
+
+Refer to the master entry file for all coding standards and loading policies:
+[AI_ENTRY.md](file:///e:/hongyu/project/yue-che/.ai/AI_ENTRY.md)
+
+## Key Constraints
+- Use `php84` and `php84c`.
+- Follow `Controller -> Logic -> Repository` pattern.
+- Refer to [server-standard.md](../docs/ai/server-standard.md) for backend and [web-standard.md](../docs/ai/web-standard.md) for frontend.
+- Chinese is the default language for communication and documentation.
+
+## Post-Task Requirement
+- **Self-Correction & Documentation**: After every task, you MUST summarize new experiences or business logic changes and update the relevant files in the `.ai/` directory.
+
+## Collaboration Mode
+- When the user explicitly requests "multi-agent" or "多角色协作", refer to `.ai/docs/ai/multi-agent-standard.md` for role definitions and process.
